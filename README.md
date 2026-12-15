@@ -96,9 +96,35 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 
-**Home Lab & Self-Hosting**
+**Home Lab & Self-Hosting** · [compose files](https://github.com/Narendrakaduru/Docker-Compose)
 
-![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white) ![Plex](https://img.shields.io/badge/plex-%23E5A00D.svg?style=for-the-badge&logo=plex&logoColor=white) ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white)
+**Platform & Management**
+
+![Portainer](https://img.shields.io/badge/Portainer-%2313BEF9.svg?style=for-the-badge&logo=portainer&logoColor=white) ![Portainer Agent](https://img.shields.io/badge/Portainer%20Agent-%2313BEF9.svg?style=for-the-badge&logo=portainer&logoColor=white) ![Dockge](https://img.shields.io/badge/Dockge-%231A73E8.svg?style=for-the-badge&logo=docker&logoColor=white) ![Homepage](https://img.shields.io/badge/Homepage-%23000000.svg?style=for-the-badge&logo=homepage&logoColor=white) ![OpenMediaVault](https://img.shields.io/badge/OpenMediaVault-%230A5FA5.svg?style=for-the-badge&logo=openmediavault&logoColor=white) ![Samba](https://img.shields.io/badge/Samba-%23BB2222.svg?style=for-the-badge&logo=samba&logoColor=white) ![macOS VM](https://img.shields.io/badge/macOS%20VM-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
+
+**Media & Storage**
+
+![Plex](https://img.shields.io/badge/plex-%23E5A00D.svg?style=for-the-badge&logo=plex&logoColor=white) ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC) ![qBittorrent](https://img.shields.io/badge/qBittorrent-%232F67BA.svg?style=for-the-badge&logo=qbittorrent&logoColor=white) ![Immich](https://img.shields.io/badge/Immich-%234250AF.svg?style=for-the-badge&logo=immich&logoColor=white) ![Nextcloud](https://img.shields.io/badge/Nextcloud-%230082C9.svg?style=for-the-badge&logo=nextcloud&logoColor=white)
+
+**Network, DNS & VPN**
+
+![AdGuard Home](https://img.shields.io/badge/AdGuard%20Home-%2368BC71.svg?style=for-the-badge&logo=adguard&logoColor=white) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white) ![BIND9](https://img.shields.io/badge/BIND9-%231B1B1B.svg?style=for-the-badge&logo=bind&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![DuckDNS](https://img.shields.io/badge/DuckDNS-%23E07B00.svg?style=for-the-badge&logo=duckdns&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Nginx Proxy Manager](https://img.shields.io/badge/Nginx%20Proxy%20Manager-%23F15833.svg?style=for-the-badge&logo=nginxproxymanager&logoColor=white) ![WireGuard](https://img.shields.io/badge/WireGuard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![OpenVPN](https://img.shields.io/badge/OpenVPN-%23EA7E20.svg?style=for-the-badge&logo=openvpn&logoColor=white)
+
+**DevOps & CI/CD**
+
+![Gitea](https://img.shields.io/badge/Gitea-%23609926.svg?style=for-the-badge&logo=gitea&logoColor=white) ![Gitea Actions](https://img.shields.io/badge/Gitea%20Actions-%23609926.svg?style=for-the-badge&logo=gitea&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab Runner](https://img.shields.io/badge/GitLab%20Runner-%23FC6D26.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Jenkins Agent](https://img.shields.io/badge/Jenkins%20Agent-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Artifactory](https://img.shields.io/badge/Artifactory-41BF47?style=for-the-badge&logo=jfrog&logoColor=white) ![Ansible Semaphore](https://img.shields.io/badge/Ansible%20Semaphore-%23EE0000.svg?style=for-the-badge&logo=ansible&logoColor=white)
+
+**Observability & Logging**
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![cAdvisor](https://img.shields.io/badge/cAdvisor-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white) ![Node Exporter](https://img.shields.io/badge/Node%20Exporter-%23E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white) ![Uptime Kuma](https://img.shields.io/badge/Uptime%20Kuma-%235CDD8B.svg?style=for-the-badge&logo=uptimekuma&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![MySpeed](https://img.shields.io/badge/MySpeed-%231B9D5E.svg?style=for-the-badge&logo=speedtest&logoColor=white)
+
+**AI & Data**
+
+![Ollama](https://img.shields.io/badge/Ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white) ![Open WebUI](https://img.shields.io/badge/Open%20WebUI-%23000000.svg?style=for-the-badge&logo=openwebui&logoColor=white) ![JupyterLab](https://img.shields.io/badge/JupyterLab-%23F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Identity, Mail & Smart Home**
+
+![Authentik](https://img.shields.io/badge/Authentik-%23FD4B2D.svg?style=for-the-badge&logo=authentik&logoColor=white) ![Mailcow](https://img.shields.io/badge/Mailcow-%232196F3.svg?style=for-the-badge&logo=mailcow&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white)
 
 ---
 
