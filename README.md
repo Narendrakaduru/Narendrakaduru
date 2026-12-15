@@ -121,7 +121,7 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
   <a href="https://narendra-kaduru.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=About.me&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/narendra-kaduru-9b3a49241/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:kadurunarendra@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/kaduru_narendra/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/narendra_kaduru/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://codepen.io/Narendrakaduru"><img src="https://img.shields.io/badge/Codepen-000000?style=flat&logo=codepen&logoColor=white" alt="CodePen" /></a>
 </p>
 
