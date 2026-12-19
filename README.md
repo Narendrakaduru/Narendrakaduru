@@ -1,18 +1,21 @@
-<h1 align="center">Hi, I'm Narendra Kaduru 👋</h1>
-
-<h3 align="center">DevOps Engineer · Cloud Infrastructure · CI/CD Automation</h3>
-
 <p align="center">
-  Building reliable, secure and automated delivery pipelines on AWS, Kubernetes and Linux.
+  <img src="assets/hero.svg" alt="Narendra Kaduru · DevOps Engineer · Cloud Infrastructure · CI/CD Automation" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://narendra-kaduru.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://narendra-kaduru.netlify.app/blogs"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
-  <a href="https://www.linkedin.com/in/narendra-kaduru-9b3a49241/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kadurunarendra@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Narendrakaduru"><img src="https://img.shields.io/badge/GitHub-121011?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=narendrakaduru&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=D4AF37&center=true&vCenter=true&width=720&lines=Jenkins+CI%2FCD+Automation;Ansible+%26+Infrastructure+as+Code;AWS+%2B+Kubernetes+in+Production;DevSecOps+Pipelines+That+Ship+Safely;Scripts+execute.+Agents+investigate." alt="Jenkins CI/CD automation, Ansible and infrastructure as code, AWS and Kubernetes, DevSecOps, AI agents" />
+</p>
+
+<p align="center">
+  <a href="https://narendra-kaduru.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=netlify&logoColor=D4AF37" alt="Portfolio" /></a>
+  <a href="https://narendra-kaduru.netlify.app/blogs"><img src="https://img.shields.io/badge/Blog-0A192F?style=for-the-badge&logo=rss&logoColor=D4AF37" alt="Blog" /></a>
+  <a href="https://www.linkedin.com/in/narendra-kaduru-9b3a49241/"><img src="https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
+  <a href="mailto:kadurunarendra@gmail.com"><img src="https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>
+  <a href="https://github.com/Narendrakaduru"><img src="https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Narendrakaduru&label=Profile%20Views&color=112240&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
@@ -41,6 +44,39 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | What it shows | Stack |
+| --- | --- | --- |
+| [Docker-Compose](https://github.com/Narendrakaduru/Docker-Compose) | Home-lab compose files: self-hosted services, observability, networking and automation | Docker, Portainer, Prometheus, Grafana |
+| [QuickCart](https://github.com/Narendrakaduru/QuickCart) | Full-stack e-commerce app, containerized for easy deployment | JavaScript, Docker |
+| [Ansible-Playbooks](https://github.com/Narendrakaduru/Ansible-Playbooks) | Configuration automation playbooks for server setup and hardening | Ansible, Jinja, Linux |
+| [vagrant-vb-infra](https://github.com/Narendrakaduru/vagrant-vb-infra) | Reproducible local infrastructure with Vagrant | Vagrant, Shell, VirtualBox |
+| [veltrix](https://github.com/Narendrakaduru/veltrix) | Web project built and deployed end to end | HTML, CSS, JavaScript |
+| [flyway_test](https://github.com/Narendrakaduru/flyway_test) | Database migration automation with Flyway | Flyway, SQL, CI/CD |
+
+<details>
+<summary><b>More projects</b></summary>
+
+- [pingora](https://github.com/Narendrakaduru/pingora) · JavaScript application
+- [zapbuy](https://github.com/Narendrakaduru/zapbuy) · TypeScript commerce application
+- [automate_Virtualbox_vm](https://github.com/Narendrakaduru/automate_Virtualbox_vm) · Automated VirtualBox VM provisioning (Shell)
+
+</details>
+
+<sub>More on [GitHub](https://github.com/Narendrakaduru?tab=repositories) →</sub>
+
+---
+
+## ✍️ Latest Writing
+
+- [Agentic Pipelines: Tools, Not a Terminal](https://narendra-kaduru.netlify.app/blog/dumb-vs-agentic-pipelines/)
+- [LocalStack Alternatives: Floci](https://narendra-kaduru.netlify.app/blog/floci-local-aws-emulator/)
+- [The Next DevOps Skill Isn't a Tool](https://narendra-kaduru.netlify.app/blog/devops-beyond-tooling/)
+- More on my [blog](https://narendra-kaduru.netlify.app/blogs)
+
+---
+
 ## 💼 Experience
 
 | Role | Company | Period |
@@ -48,6 +84,11 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 | Senior Software Engineer | VisionsDream Cloud | Nov 2025 – Present |
 | Software Engineer | iElektron Technologies | Jan 2024 – Aug 2024 |
 | Senior Software Engineer | HCL Technologies | Feb 2022 – Aug 2023 |
+
+**Career Break** · DevOps Upskilling & Home Lab · *Sep 2024 – Oct 2025*
+- Built a self-hosted home lab with Docker Compose, monitoring and networking.
+- Automated environments with Ansible, Packer and Vagrant.
+- Containerized and deployed Flask/React apps; published a portfolio and DevOps blog.
 
 **Jupiter MBEAL** · Mercedes-Benz (Automotive) · *DevOps Engineer*
 - Built Grafana dashboards to monitor server-side DaVinci licenses and Jira ticket status.
@@ -96,7 +137,10 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 
-**Home Lab & Self-Hosting** · [compose files](https://github.com/Narendrakaduru/Docker-Compose)
+<details>
+<summary><b>🏠 Home Lab & Self-Hosting</b> — click to expand my self-hosted stack</summary>
+
+**Compose files:** [Docker-Compose](https://github.com/Narendrakaduru/Docker-Compose)
 
 **Platform & Management**
 
@@ -126,9 +170,15 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 
 ![Authentik](https://img.shields.io/badge/Authentik-%23FD4B2D.svg?style=for-the-badge&logo=authentik&logoColor=white) ![Mailcow](https://img.shields.io/badge/Mailcow-%232196F3.svg?style=for-the-badge&logo=mailcow&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white)
 
+</details>
+
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity & Stats
+
+<p align="center">
+  <img src="https://gitbanners.com/Narendrakaduru/activity.svg?bg=0B1F4A&accent=D4AF37&heat=D4AF37&border=0" alt="Contribution graph" />
+</p>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Narendrakaduru&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
@@ -136,19 +186,25 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Narendrakaduru&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Narendrakaduru&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 </p>
 
 ---
 
 ## 🌐 Connect with Me
 
-<p align="left">
-  <a href="https://narendra-kaduru.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=About.me&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/narendra-kaduru-9b3a49241/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kadurunarendra@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/narendra_kaduru/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://codepen.io/Narendrakaduru"><img src="https://img.shields.io/badge/Codepen-000000?style=flat&logo=codepen&logoColor=white" alt="CodePen" /></a>
+<p align="center">
+  <a href="https://narendra-kaduru.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=netlify&logoColor=D4AF37" alt="Portfolio" /></a>
+  <a href="https://narendra-kaduru.netlify.app/blogs"><img src="https://img.shields.io/badge/Blog-0A192F?style=for-the-badge&logo=rss&logoColor=D4AF37" alt="Blog" /></a>
+  <a href="https://www.linkedin.com/in/narendra-kaduru-9b3a49241/"><img src="https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
+  <a href="mailto:kadurunarendra@gmail.com"><img src="https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>
+  <a href="https://www.instagram.com/narendra_kaduru/"><img src="https://img.shields.io/badge/Instagram-0A192F?style=for-the-badge&logo=instagram&logoColor=D4AF37" alt="Instagram" /></a>
+  <a href="https://codepen.io/Narendrakaduru"><img src="https://img.shields.io/badge/CodePen-0A192F?style=for-the-badge&logo=codepen&logoColor=D4AF37" alt="CodePen" /></a>
 </p>
 
 <p align="center"><i>Thanks for stopping by — always happy to talk cloud, automation and platform engineering.</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:112240,100:D4AF37&height=120&section=footer" alt="Footer" />
+</p>
