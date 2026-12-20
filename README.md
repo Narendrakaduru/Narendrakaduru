@@ -73,7 +73,6 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 - [Agentic Pipelines: Tools, Not a Terminal](https://narendra-kaduru.netlify.app/blog/dumb-vs-agentic-pipelines/)
 - [LocalStack Alternatives: Floci](https://narendra-kaduru.netlify.app/blog/floci-local-aws-emulator/)
 - [The Next DevOps Skill Isn't a Tool](https://narendra-kaduru.netlify.app/blog/devops-beyond-tooling/)
-- More on my [blog](https://narendra-kaduru.netlify.app/blogs)
 
 ---
 
