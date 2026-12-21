@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://narendra-kaduru.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=netlify&logoColor=D4AF37" alt="Portfolio" /></a>
   <a href="https://narendra-kaduru.netlify.app/blogs"><img src="https://img.shields.io/badge/Blog-0A192F?style=for-the-badge&logo=rss&logoColor=D4AF37" alt="Blog" /></a>
-  <a href="https://www.linkedin.com/in/narendra-kaduru-9b3a49241/"><img src="https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/narendra-kaduru/"><img src="https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
   <a href="mailto:kadurunarendra@gmail.com"><img src="https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>
   <a href="https://github.com/Narendrakaduru"><img src="https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub" /></a>
 </p>
@@ -196,7 +196,7 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 <p align="center">
   <a href="https://narendra-kaduru.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=netlify&logoColor=D4AF37" alt="Portfolio" /></a>
   <a href="https://narendra-kaduru.netlify.app/blogs"><img src="https://img.shields.io/badge/Blog-0A192F?style=for-the-badge&logo=rss&logoColor=D4AF37" alt="Blog" /></a>
-  <a href="https://www.linkedin.com/in/narendra-kaduru-9b3a49241/"><img src="https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/narendra-kaduru/"><img src="https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>
   <a href="mailto:kadurunarendra@gmail.com"><img src="https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>
   <a href="https://www.instagram.com/narendra_kaduru/"><img src="https://img.shields.io/badge/Instagram-0A192F?style=for-the-badge&logo=instagram&logoColor=D4AF37" alt="Instagram" /></a>
   <a href="https://codepen.io/Narendrakaduru"><img src="https://img.shields.io/badge/CodePen-0A192F?style=for-the-badge&logo=codepen&logoColor=D4AF37" alt="CodePen" /></a>
