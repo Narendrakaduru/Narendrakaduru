@@ -180,13 +180,12 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Narendrakaduru&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Narendrakaduru&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img height="165" src="assets/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="assets/top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Narendrakaduru&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 </p>
 
 ---
