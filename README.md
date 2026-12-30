@@ -70,9 +70,9 @@ I'm a DevOps engineer with **3+ years of experience** in automation, CI/CD and c
 
 ## ✍️ Latest Writing
 
+- [Kiri vs Docker Desktop on Windows](https://narendra-kaduru.netlify.app/blog/kiri-vs-docker-desktop-windows/)
 - [Rustyfiles: A Faster, Calmer File Manager](https://narendra-kaduru.netlify.app/blog/rustyfiles-a-faster-calmer-file-manager/)
 - [DevOps MCP Servers: Pick by Job, Not Hype](https://narendra-kaduru.netlify.app/blog/devops-mcp-servers-pick-by-job/)
-- [AWS Amplify in 2026: Gen 2 vs Gen 3](https://narendra-kaduru.netlify.app/blog/aws-amplify-gen-2-vs-gen-3/)
 
 ---
 
